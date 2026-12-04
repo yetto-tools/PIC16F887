@@ -1,0 +1,11 @@
+# Proyecto PyxPic (docs/proyecto.md): un perfil por destino.
+[project]
+name = "I2C_LCD_16F887"
+main = "main.c"
+sources = ["i2c_ssd1306.c"]
+devices_dir = "e:/ESP-32/Pyxpic/devices"
+
+[target.pic16f887]
+device = "PIC16F887"
+clock = "Internal 8MHz"
+output = "build/I2C_LCD_16F887.hex"
