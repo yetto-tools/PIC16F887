@@ -1,3 +1,4 @@
 build/
-# video original del telefono (se publica demo.mp4, sin audio)
+# videos originales del telefono (se publica demo.mp4, sin audio)
 docs/img/video.mp4
+docs/img/VID_*.mp4

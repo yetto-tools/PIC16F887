@@ -4,7 +4,7 @@ Demo en C (XC8) que muestra texto, figuras e imágenes en una pantalla OLED SSD1
 
 ## Fotos y video
 
-> **Estas capturas son anteriores a la corrección** del fallo de XC8 (ver [Aviso sobre XC8](#aviso-sobre-xc8)): por eso las letras salen cambiadas y las imágenes repetidas. La corrección está comprobada en emulador y falta verificarla en la placa.
+Capturas del montaje real, tomadas del video de la demo:
 
 | Figuras | Texto | Líneas | `bank` | `house` |
 |---|---|---|---|---|
