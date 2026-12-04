@@ -14,6 +14,10 @@ Capturas del montaje real, tomadas del video de la demo:
 
 [Ver el video (MP4, sin audio)](docs/img/demo.mp4)
 
+## Simulación en Proteus
+
+![Simulación en Proteus del PIC16F887 con el OLED SSD1306](docs/proteus-simulador.png)
+
 ## Componentes
 
 | Cantidad | Componente | Notas |
